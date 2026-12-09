@@ -1,8 +1,12 @@
 {
-  "target_cluster": "_(điền)_",
-  "hypothesis": "_(điền)_",
-  "lesson": "_(điền)_",
-  "evidence_task_ids": [],
-  "predicted_delta_pp": null,
-  "predicted_token_change_pct": null
+  "target_cluster": "chunk:edge_empty",
+  "hypothesis": "Prompt v0 không nêu rõ hợp đồng biên cho họ chunk (từ chối đầu vào rỗng và size <= 0, giữ batch lẻ cuối) và họ moving_average (từ chối window <= 0 hoặc window > độ dài đầu vào, kể cả đầu vào rỗng), khiến cả hai họ trượt evaluator trên tập dev.",
+  "lesson": "For chunking functions, reject empty inputs and nonpositive batch sizes while keeping any trailing partial batch. For moving average functions, reject nonpositive windows and any window longer than the input, including empty input.",
+  "evidence_task_ids": [
+    "dev-chunk-50ce085b3a",
+    "dev-chunk-5a0b7d48d0",
+    "dev-chunk-f227677edf"
+  ],
+  "predicted_delta_pp": 15.0,
+  "predicted_token_change_pct": 8.0
 }
