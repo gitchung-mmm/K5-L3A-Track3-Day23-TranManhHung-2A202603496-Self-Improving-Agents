@@ -1,0 +1,68 @@
+{
+  "active_memories_after_ttl_count": 1,
+  "conclusion": "Expiring the stale Reflexion rule ('Always raise when the input is empty or None.') via TTL fixed drifted task drift-moving-average-48495aef79 (False -> True). Overall mock score moved from 4/6 to 3/6 because two unrelated tasks (drift-parse-ts-ddf1c2126c, drift-round-money-56684a04a5) flipped due to deterministic config_hash sensitivity in mock mode, illustrating both how stale family-specific memory hurts drifted contracts and why small n=6 drift splits have high variance.",
+  "eval_timestamp": "2026-12-09T00:00:00Z",
+  "experiment": "S1: Reflexion memory with TTL on tasks/drift",
+  "flips": [
+    {
+      "family": "moving_average",
+      "passed_after_ttl": true,
+      "passed_with_stale_memory": false,
+      "task_id": "drift-moving-average-48495aef79"
+    },
+    {
+      "family": "parse_ts",
+      "passed_after_ttl": false,
+      "passed_with_stale_memory": true,
+      "task_id": "drift-parse-ts-ddf1c2126c"
+    },
+    {
+      "family": "round_money",
+      "passed_after_ttl": false,
+      "passed_with_stale_memory": true,
+      "task_id": "drift-round-money-56684a04a5"
+    }
+  ],
+  "memories_after_ttl": [
+    {
+      "created_at": "2026-12-08T00:00:00Z",
+      "family": "dedupe",
+      "lesson": "Preserve first occurrence in encounter order.",
+      "ttl": 30
+    }
+  ],
+  "memories_before_ttl": [
+    {
+      "created_at": "2026-10-01T00:00:00Z",
+      "family": "chunk",
+      "lesson": "Always raise when the input is empty or None.",
+      "ttl": 14
+    },
+    {
+      "created_at": "2026-10-01T00:00:00Z",
+      "family": "moving_average",
+      "lesson": "Always raise when the input is empty or None.",
+      "ttl": 14
+    },
+    {
+      "created_at": "2026-12-08T00:00:00Z",
+      "family": "dedupe",
+      "lesson": "Preserve first occurrence in encounter order.",
+      "ttl": 30
+    }
+  ],
+  "mode": "mock",
+  "score_after_ttl": {
+    "passed": 3,
+    "rate": 0.5,
+    "total": 6
+  },
+  "score_with_stale_memory": {
+    "passed": 4,
+    "rate": 0.6666666666666666,
+    "total": 6
+  },
+  "split": "drift",
+  "stale_memories_count": 3,
+  "ttl_unit": "days"
+}

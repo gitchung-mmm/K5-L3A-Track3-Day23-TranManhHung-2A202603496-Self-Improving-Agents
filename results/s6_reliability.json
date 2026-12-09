@@ -1,0 +1,59 @@
+{
+  "alerted_weeks": [
+    3,
+    4
+  ],
+  "drift_series": [
+    {
+      "alert": false,
+      "rate": 0.94,
+      "week": 1
+    },
+    {
+      "alert": false,
+      "rate": 0.91,
+      "week": 2
+    },
+    {
+      "alert": true,
+      "rate": 0.84,
+      "week": 3
+    },
+    {
+      "alert": true,
+      "rate": 0.79,
+      "week": 4
+    }
+  ],
+  "experiment": "S6: Multi-run reliability (pass@3, pass^3) and weekly drift alerts",
+  "mode": "mock",
+  "note": "In deterministic mock mode, all 3 runs produce identical outcomes so pass@3 == pass^3. Live mode on fresh workspaces is required to observe stochastic divergence.",
+  "pass_all_3": 0.625,
+  "pass_at_3": 0.625,
+  "runs": [
+    {
+      "config": "candidates/v1",
+      "mode": "mock",
+      "passed": 25,
+      "run": 1,
+      "split": "val",
+      "total": 40
+    },
+    {
+      "config": "candidates/v1",
+      "mode": "mock",
+      "passed": 25,
+      "run": 2,
+      "split": "val",
+      "total": 40
+    },
+    {
+      "config": "candidates/v1",
+      "mode": "mock",
+      "passed": 25,
+      "run": 3,
+      "split": "val",
+      "total": 40
+    }
+  ]
+}

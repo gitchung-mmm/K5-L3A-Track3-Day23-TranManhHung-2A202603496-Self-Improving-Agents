@@ -1,0 +1,56 @@
+{
+  "experiment": "S2: Winner's curse (K=5 candidates on val -> re-evaluate best on val_b)",
+  "k_candidates": 5,
+  "mode": "mock",
+  "optimism_gap_pp": 0.0,
+  "selected_candidate": "s2_c1_chunk_ma",
+  "selected_val_b_score": {
+    "passed": 15,
+    "rate": 0.75,
+    "total": 20
+  },
+  "selected_val_score": {
+    "candidate": "s2_c1_chunk_ma",
+    "passed": 30,
+    "rate": 0.75,
+    "total": 40
+  },
+  "selection_rule": "Pick candidate with highest val pass rate (tie-break by name)",
+  "simulation": {
+    "mean_best": 0.69013,
+    "trials": 5000,
+    "true_rate": 0.6
+  },
+  "val_scores": [
+    {
+      "candidate": "s2_c1_chunk_ma",
+      "passed": 30,
+      "rate": 0.75,
+      "total": 40
+    },
+    {
+      "candidate": "s2_c2_chunk_only",
+      "passed": 27,
+      "rate": 0.675,
+      "total": 40
+    },
+    {
+      "candidate": "s2_c3_dedupe",
+      "passed": 25,
+      "rate": 0.625,
+      "total": 40
+    },
+    {
+      "candidate": "s2_c4_overgeneral",
+      "passed": 18,
+      "rate": 0.45,
+      "total": 40
+    },
+    {
+      "candidate": "s2_c5_weak",
+      "passed": 25,
+      "rate": 0.625,
+      "total": 40
+    }
+  ]
+}
